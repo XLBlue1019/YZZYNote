@@ -1,6 +1,7 @@
 ![YZZYNoteIcon](./YZZYNoteIcon.png)
 # YZZYNote！一个桌面通知板软件
 
+（其实只是为学校综合实践活动而开发的......）
 
 ---
 
